@@ -1,0 +1,205 @@
+{
+  "model": "egyptian-budget-profile-baseline",
+  "trainedAt": "2026-05-10T10:04:11.481942+00:00",
+  "categories": [
+    "Food",
+    "Transport",
+    "Bills",
+    "Rent",
+    "Health",
+    "Education",
+    "Entertainment",
+    "Shopping",
+    "Investments",
+    "Subscriptions",
+    "Other"
+  ],
+  "profiles": {
+    "high_saver": {
+      "sampleSize": 8730,
+      "recommendedSavingsRate": 0.3503,
+      "planSuccessRate": 0.9497,
+      "spentShareByCategory": {
+        "Food": 0.1967,
+        "Transport": 0.0862,
+        "Bills": 0.0725,
+        "Rent": 0.1729,
+        "Health": 0.0483,
+        "Education": 0.0481,
+        "Entertainment": 0.048,
+        "Shopping": 0.0577,
+        "Investments": 0.173,
+        "Subscriptions": 0.0193,
+        "Other": 0.0774
+      },
+      "limitShareOfIncome": {
+        "Food": 0.1223,
+        "Transport": 0.0539,
+        "Bills": 0.0463,
+        "Rent": 0.1148,
+        "Health": 0.0319,
+        "Education": 0.0319,
+        "Entertainment": 0.0319,
+        "Shopping": 0.0383,
+        "Investments": 0.1148,
+        "Subscriptions": 0.0128,
+        "Other": 0.051
+      }
+    },
+    "student": {
+      "sampleSize": 9036,
+      "recommendedSavingsRate": 0.0386,
+      "planSuccessRate": 0.8984,
+      "spentShareByCategory": {
+        "Food": 0.2784,
+        "Transport": 0.1894,
+        "Bills": 0.0507,
+        "Rent": 0.1133,
+        "Health": 0.0283,
+        "Education": 0.1131,
+        "Entertainment": 0.0945,
+        "Shopping": 0.0567,
+        "Investments": 0.0,
+        "Subscriptions": 0.0284,
+        "Other": 0.0472
+      },
+      "limitShareOfIncome": {
+        "Food": 0.259,
+        "Transport": 0.1776,
+        "Bills": 0.0484,
+        "Rent": 0.1121,
+        "Health": 0.028,
+        "Education": 0.1121,
+        "Entertainment": 0.0934,
+        "Shopping": 0.056,
+        "Investments": 0.0,
+        "Subscriptions": 0.028,
+        "Other": 0.0467
+      }
+    },
+    "family_owned_home": {
+      "sampleSize": 8460,
+      "recommendedSavingsRate": 0.1916,
+      "planSuccessRate": 0.9064,
+      "spentShareByCategory": {
+        "Food": 0.2988,
+        "Transport": 0.1261,
+        "Bills": 0.1313,
+        "Rent": 0.0189,
+        "Health": 0.0756,
+        "Education": 0.0944,
+        "Entertainment": 0.0472,
+        "Shopping": 0.0661,
+        "Investments": 0.0755,
+        "Subscriptions": 0.0189,
+        "Other": 0.0471
+      },
+      "limitShareOfIncome": {
+        "Food": 0.2343,
+        "Transport": 0.0995,
+        "Bills": 0.1057,
+        "Rent": 0.0157,
+        "Health": 0.0628,
+        "Education": 0.0785,
+        "Entertainment": 0.0393,
+        "Shopping": 0.055,
+        "Investments": 0.0628,
+        "Subscriptions": 0.0157,
+        "Other": 0.0393
+      }
+    },
+    "single_low_income": {
+      "sampleSize": 8604,
+      "recommendedSavingsRate": 0.0662,
+      "planSuccessRate": 0.8998,
+      "spentShareByCategory": {
+        "Food": 0.2685,
+        "Transport": 0.1476,
+        "Bills": 0.1017,
+        "Rent": 0.2265,
+        "Health": 0.0473,
+        "Education": 0.0095,
+        "Entertainment": 0.038,
+        "Shopping": 0.0568,
+        "Investments": 0.0094,
+        "Subscriptions": 0.019,
+        "Other": 0.0756
+      },
+      "limitShareOfIncome": {
+        "Food": 0.2421,
+        "Transport": 0.1343,
+        "Bills": 0.0941,
+        "Rent": 0.218,
+        "Health": 0.0454,
+        "Education": 0.0091,
+        "Entertainment": 0.0363,
+        "Shopping": 0.0545,
+        "Investments": 0.0091,
+        "Subscriptions": 0.0182,
+        "Other": 0.0727
+      }
+    },
+    "family_renting": {
+      "sampleSize": 9306,
+      "recommendedSavingsRate": 0.1155,
+      "planSuccessRate": 0.9037,
+      "spentShareByCategory": {
+        "Food": 0.2896,
+        "Transport": 0.1059,
+        "Bills": 0.1119,
+        "Rent": 0.2363,
+        "Health": 0.0665,
+        "Education": 0.0759,
+        "Entertainment": 0.0285,
+        "Shopping": 0.0379,
+        "Investments": 0.019,
+        "Subscriptions": 0.0095,
+        "Other": 0.0191
+      },
+      "limitShareOfIncome": {
+        "Food": 0.2478,
+        "Transport": 0.0909,
+        "Bills": 0.0981,
+        "Rent": 0.2152,
+        "Health": 0.0603,
+        "Education": 0.0689,
+        "Entertainment": 0.0258,
+        "Shopping": 0.0344,
+        "Investments": 0.0172,
+        "Subscriptions": 0.0086,
+        "Other": 0.0172
+      }
+    },
+    "single_middle_income": {
+      "sampleSize": 9864,
+      "recommendedSavingsRate": 0.1794,
+      "planSuccessRate": 0.9337,
+      "spentShareByCategory": {
+        "Food": 0.2165,
+        "Transport": 0.1177,
+        "Bills": 0.0823,
+        "Rent": 0.229,
+        "Health": 0.0383,
+        "Education": 0.0288,
+        "Entertainment": 0.0766,
+        "Shopping": 0.0765,
+        "Investments": 0.048,
+        "Subscriptions": 0.0288,
+        "Other": 0.0574
+      },
+      "limitShareOfIncome": {
+        "Food": 0.1711,
+        "Transport": 0.0933,
+        "Bills": 0.0665,
+        "Rent": 0.1927,
+        "Health": 0.0321,
+        "Education": 0.0241,
+        "Entertainment": 0.0642,
+        "Shopping": 0.0642,
+        "Investments": 0.0401,
+        "Subscriptions": 0.0241,
+        "Other": 0.0482
+      }
+    }
+  }
+}

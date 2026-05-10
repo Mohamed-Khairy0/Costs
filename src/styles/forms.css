@@ -1,0 +1,27 @@
+.input {
+  min-height: 2.75rem;
+  width: 100%;
+  border-radius: 0.875rem;
+  border: 1px solid rgba(100, 116, 139, 0.22);
+  background: rgba(255, 255, 255, 0.72);
+  padding: 0.75rem 0.875rem;
+  color: #0f172a;
+  outline: none;
+  transition: border-color 160ms ease, box-shadow 160ms ease, background 160ms ease;
+}
+
+.input:focus {
+  border-color: rgba(16, 185, 129, 0.7);
+  box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.12);
+}
+
+.dark .input {
+  border-color: rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.06);
+  color: white;
+}
+
+.dark select.input option {
+  background: #0b1210;
+  color: #f8fafc;
+}

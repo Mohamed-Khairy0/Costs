@@ -1,0 +1,11 @@
+.env.local
+.env.*.local
+node_modules/
+dist/
+release/
+*.jks
+__pycache__/
+*.pyc
+backend/training_data/
+backend/training_data_sample/
+backend/training_data_smoke/
